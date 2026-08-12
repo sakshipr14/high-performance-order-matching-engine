@@ -10,6 +10,8 @@ npm test
 npm start
 ```
 
+Open `http://localhost:3001/health`. Set `PORT` if you need another local port.
+
 Endpoints: `GET /health`, `GET /v1/books/:symbol?depth=10`, `POST /v1/books/:symbol/orders`, and `DELETE /v1/books/:symbol/orders/:id`.
 
 ## Benchmark

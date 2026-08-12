@@ -28,6 +28,8 @@ const server = http.createServer(async (req, res) => {
     return json(res, 404, { error: 'not found' });
   } catch (error) { return json(res, 400, { error: error.message }); }
 });
-const port = Number(process.env.PORT) || 3000;
+// Port 3000 is commonly occupied by frontend development servers; use 3001 locally.
+// Hosting providers set PORT explicitly, so this does not affect deployment.
+const port = Number(process.env.PORT) || 3001;
 server.listen(port, () => console.log(`matching-engine listening on ${port}`));
 module.exports = { server };
