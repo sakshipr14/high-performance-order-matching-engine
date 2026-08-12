@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Velocity Exchange</title><link rel="stylesheet" href="/styles.css"></head>
+<body>
+  <header><div class="brand"><span class="mark">V</span><span>VELOCITY</span><small>EXCHANGE</small></div><div class="connection"><i></i> LIVE ENGINE</div></header>
+  <main>
+    <section class="hero"><div><p class="eyebrow">SIMULATED SPOT MARKET</p><h1>BTC-USD <span id="last-price">—</span></h1><p class="sub">Low-latency price-time-priority matching</p></div><div class="metrics"><div><b id="trade-count">0</b><span>TRADES</span></div><div><b id="orders-count">0</b><span>OPEN ORDERS</span></div><div><b>2.20 µs</b><span>P50 LATENCY</span></div></div></section>
+    <section class="grid">
+      <article class="panel order-panel"><div class="panel-title"><h2>Place order</h2><span>BTC-USD</span></div><div class="tabs"><button class="active" data-side="buy">Buy</button><button data-side="sell">Sell</button></div><form id="order-form"><label>Order type<select id="type"><option value="limit">Limit</option><option value="market">Market</option></select></label><label id="price-field">Price (USD)<input id="price" type="number" min="0.01" step="0.01" value="65000" required></label><label>Quantity (BTC)<input id="quantity" type="number" min="0.0001" step="0.0001" value="0.0100" required></label><div class="total"><span>Estimated total</span><b id="estimated">$650.00</b></div><button class="submit buy" id="submit" type="submit">Place buy order</button></form><p class="result" id="result">Ready to match.</p></article>
+      <article class="panel book-panel"><div class="panel-title"><h2>Order book</h2><span>Price / quantity</span></div><div class="book-head"><span>PRICE (USD)</span><span>SIZE (BTC)</span><span>TOTAL</span></div><div id="asks" class="levels asks"></div><div class="spread"><span>SPREAD</span><b id="spread">—</b></div><div id="bids" class="levels bids"></div></article>
+      <article class="panel trades-panel"><div class="panel-title"><h2>Recent trades</h2><span id="stream-status">CONNECTING</span></div><div class="trade-head"><span>TIME</span><span>PRICE</span><span>SIZE</span></div><div id="trades" class="trade-list"><p class="empty">No trades yet — submit crossing orders to match.</p></div></article>
+    </section>
+    <section class="tips"><span>HOW IT WORKS</span><p>Limit orders rest at your chosen price. Market orders immediately match the best available liquidity. Matching follows strict price-time priority.</p></section>
+  </main><script src="/app.js"></script>
+</body></html>
