@@ -1,0 +1,13 @@
+{
+  "name": "high-performance-order-matching-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "In-memory price-time-priority matching engine with benchmark tooling",
+  "engines": { "node": ">=16" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/order-book.test.js",
+    "benchmark": "node benchmark/load.js",
+    "profile": "node --prof benchmark/load.js"
+  }
+}

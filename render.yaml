@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: matching-engine-api
+    runtime: docker
+    healthCheckPath: /health
+    plan: free
