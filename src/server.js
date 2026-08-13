@@ -89,7 +89,7 @@ const server = http.createServer(async (req, res) => {
 // Port 3000 is commonly occupied by frontend development servers; use 3001 locally.
 // Hosting providers set PORT explicitly, so this does not affect deployment.
 const port = Number(process.env.PORT) || 3001;
-server.listen(port, () => console.log(`matching-engine listening on ${port}`));
+server.listen(port, '0.0.0.0', () => console.log(`matching-engine listening on ${port}`));
 getBook(demoSymbol);
 setInterval(runMarketSimulation, 1800).unref();
 module.exports = { server };
